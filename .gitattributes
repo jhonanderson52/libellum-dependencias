@@ -1,0 +1,4 @@
+# Copia literal: git NO debe tocar los finales de linea. Sin esto, al clonar en Windows cada
+# fichero se convertiria a CRLF y el archivo dejaria de ser byte a byte lo que se compilo, que es
+# justo lo unico que este repositorio tiene que garantizar.
+* -text

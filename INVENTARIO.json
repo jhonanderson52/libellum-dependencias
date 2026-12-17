@@ -1,0 +1,389 @@
+{
+  "organizacion": "rustdesk-org",
+  "paquetes": [
+    {
+      "paquete": "arboard",
+      "version": "3.4.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "arboard",
+      "commit": "c7d5781f563176df9efd8df6287e823fb1b9bed5",
+      "bytes": 219551
+    },
+    {
+      "paquete": "clipboard-master",
+      "version": "4.0.0-beta.6",
+      "licencia": "MIT",
+      "repositorio": "clipboard-master",
+      "commit": "522fafb65edfe7939cf63fa797f916569ecab595",
+      "bytes": 57085
+    },
+    {
+      "paquete": "confy",
+      "version": "0.4.0-2",
+      "licencia": "MIT/X11 OR Apache-2.0",
+      "repositorio": "confy",
+      "commit": "83db9ec19a2f97e9718aef69e4fc5611bb382479",
+      "bytes": 23411
+    },
+    {
+      "paquete": "cpal",
+      "version": "0.15.3",
+      "licencia": "Apache-2.0",
+      "repositorio": "cpal",
+      "commit": "3361bd6aa877e110f6df6cd98dc7c7f6427cb79b",
+      "bytes": 573126
+    },
+    {
+      "paquete": "default-net",
+      "version": "0.22.0",
+      "licencia": "MIT",
+      "repositorio": "netdev",
+      "commit": "cda9ab9d65b7c9e5d455d4300187d3fb96a542ab",
+      "bytes": 125313
+    },
+    {
+      "paquete": "default_net",
+      "version": "0.1.0",
+      "licencia": "(sin declarar)",
+      "repositorio": "default_net",
+      "commit": "78f8f70cd85151a3a2c4a3230d80d5272703c02e",
+      "bytes": 14348
+    },
+    {
+      "paquete": "filedescriptor",
+      "version": "0.8.2",
+      "licencia": "MIT",
+      "repositorio": "wezterm",
+      "commit": "a181db18cbd59fc797ad5f34a06569de3dfab927",
+      "bytes": 51901
+    },
+    {
+      "paquete": "impersonate_system",
+      "version": "0.1.0",
+      "licencia": "(sin declarar)",
+      "repositorio": "impersonate-system",
+      "commit": "2f429010a5a10b1fe5eceb553c6672fd53d20167",
+      "bytes": 11648
+    },
+    {
+      "paquete": "interceptor",
+      "version": "0.14.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 297483
+    },
+    {
+      "paquete": "kcp-sys",
+      "version": "0.1.0",
+      "licencia": "MIT",
+      "repositorio": "kcp-sys",
+      "commit": "938eda3e5e9757a612385503af7a6cb1189b2cdd",
+      "bytes": 573701
+    },
+    {
+      "paquete": "machine-uid",
+      "version": "0.3.0",
+      "licencia": "MIT",
+      "repositorio": "machine-uid",
+      "commit": "381ff579c1dc3a6c54db9dfec47c44bcb0246542",
+      "bytes": 11530
+    },
+    {
+      "paquete": "magnum-opus",
+      "version": "0.4.0",
+      "licencia": "MIT/Apache-2.0",
+      "repositorio": "magnum-opus",
+      "commit": "588c6e1f9ed50c3a01fa64f3bd3e7cdb0378a114",
+      "bytes": 50435
+    },
+    {
+      "paquete": "nokhwa",
+      "version": "0.10.7",
+      "licencia": "Apache-2.0",
+      "repositorio": "nokhwa",
+      "commit": "f149b074d081004920495f04444503a2379ca795",
+      "bytes": 7359644
+    },
+    {
+      "paquete": "nokhwa-bindings-linux",
+      "version": "0.1.1",
+      "licencia": "Apache-2.0",
+      "repositorio": "nokhwa",
+      "commit": "f149b074d081004920495f04444503a2379ca795",
+      "bytes": 46204
+    },
+    {
+      "paquete": "nokhwa-bindings-macos",
+      "version": "0.2.2",
+      "licencia": "Apache-2.0",
+      "repositorio": "nokhwa",
+      "commit": "f149b074d081004920495f04444503a2379ca795",
+      "bytes": 110571
+    },
+    {
+      "paquete": "nokhwa-bindings-windows",
+      "version": "0.4.2",
+      "licencia": "Apache-2.0",
+      "repositorio": "nokhwa",
+      "commit": "f149b074d081004920495f04444503a2379ca795",
+      "bytes": 63599
+    },
+    {
+      "paquete": "nokhwa-core",
+      "version": "0.1.5",
+      "licencia": "Apache-2.0",
+      "repositorio": "nokhwa",
+      "commit": "f149b074d081004920495f04444503a2379ca795",
+      "bytes": 107224
+    },
+    {
+      "paquete": "parity-tokio-ipc",
+      "version": "0.7.3-6",
+      "licencia": "MIT/Apache-2.0",
+      "repositorio": "parity-tokio-ipc",
+      "commit": "d0ae39bffe5d5a3e8d82a1b6bcb1ca5a9b2f1c01",
+      "bytes": 39254
+    },
+    {
+      "paquete": "portable-pty",
+      "version": "0.8.1",
+      "licencia": "MIT",
+      "repositorio": "wezterm",
+      "commit": "a181db18cbd59fc797ad5f34a06569de3dfab927",
+      "bytes": 87181
+    },
+    {
+      "paquete": "rdev",
+      "version": "0.5.0-2",
+      "licencia": "MIT",
+      "repositorio": "rdev",
+      "commit": "bfb285414f04be94a98063e645c334a9966758ea",
+      "bytes": 226640
+    },
+    {
+      "paquete": "rtcp",
+      "version": "0.13.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 372860
+    },
+    {
+      "paquete": "rtp",
+      "version": "0.13.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 329245
+    },
+    {
+      "paquete": "sciter-rs",
+      "version": "0.5.57",
+      "licencia": "MIT",
+      "repositorio": "rust-sciter",
+      "commit": "5322f3a755a0e6bf999fbc60d1efc35246c0f821",
+      "bytes": 504156
+    },
+    {
+      "paquete": "sdp",
+      "version": "0.8.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 154155
+    },
+    {
+      "paquete": "stun",
+      "version": "0.8.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 208581
+    },
+    {
+      "paquete": "sysinfo",
+      "version": "0.29.10",
+      "licencia": "MIT",
+      "repositorio": "sysinfo",
+      "commit": "90b1705d909a4902dbbbdea37ee64db17841077d",
+      "bytes": 714127
+    },
+    {
+      "paquete": "tao",
+      "version": "0.25.0",
+      "licencia": "Apache-2.0",
+      "repositorio": "tao",
+      "commit": "74684bd8b7f565a0edf9412f7403f6433f0d5efb",
+      "bytes": 3343523
+    },
+    {
+      "paquete": "tfc",
+      "version": "0.7.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "The-Fat-Controller",
+      "commit": "78bb80a8e596e4c14ae57c8448f5fca75f91f2b0",
+      "bytes": 2102339
+    },
+    {
+      "paquete": "tokio-socks",
+      "version": "0.5.2-3",
+      "licencia": "MIT",
+      "repositorio": "tokio-socks",
+      "commit": "bdb9aa3de5bac41602d0742b8ef6bbc6bfebd127",
+      "bytes": 70705
+    },
+    {
+      "paquete": "tokio-tungstenite",
+      "version": "0.29.0",
+      "licencia": "MIT",
+      "repositorio": "tokio-tungstenite",
+      "commit": "c241b11b03de4881faf1ecd2fe6e867c92f3013b",
+      "bytes": 188199
+    },
+    {
+      "paquete": "tungstenite",
+      "version": "0.29.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "tungstenite-rs",
+      "commit": "efce47e5364f00a63302cf07ab1fb13ded478914",
+      "bytes": 6213637
+    },
+    {
+      "paquete": "turn",
+      "version": "0.10.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 322218
+    },
+    {
+      "paquete": "wallpaper",
+      "version": "3.2.0",
+      "licencia": "Unlicense",
+      "repositorio": "wallpaper.rs",
+      "commit": "ce4a0cd3f58327c7cc44d15a63706fb0c022bacf",
+      "bytes": 20584
+    },
+    {
+      "paquete": "webm",
+      "version": "1.1.0",
+      "licencia": "MPL-2.0",
+      "repositorio": "rust-webm",
+      "commit": "d2c4d3ac133c7b0e4c0f656da710b48391981e64",
+      "bytes": 2854806
+    },
+    {
+      "paquete": "webm-sys",
+      "version": "1.0.4",
+      "licencia": "MPL-2.0",
+      "repositorio": "rust-webm",
+      "commit": "d2c4d3ac133c7b0e4c0f656da710b48391981e64",
+      "bytes": 2845349
+    },
+    {
+      "paquete": "webrtc",
+      "version": "0.13.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 945189
+    },
+    {
+      "paquete": "webrtc-data",
+      "version": "0.11.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 121427
+    },
+    {
+      "paquete": "webrtc-dtls",
+      "version": "0.12.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 622261
+    },
+    {
+      "paquete": "webrtc-ice",
+      "version": "0.13.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 518429
+    },
+    {
+      "paquete": "webrtc-mdns",
+      "version": "0.9.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 177182
+    },
+    {
+      "paquete": "webrtc-media",
+      "version": "0.10.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 215276
+    },
+    {
+      "paquete": "webrtc-sctp",
+      "version": "0.12.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 678586
+    },
+    {
+      "paquete": "webrtc-srtp",
+      "version": "0.15.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 168658
+    },
+    {
+      "paquete": "webrtc-util",
+      "version": "0.11.0",
+      "licencia": "MIT OR Apache-2.0",
+      "repositorio": "webrtc",
+      "commit": "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63",
+      "bytes": 324884
+    }
+  ],
+  "no_usados_en_windows": [
+    [
+      "android-wakelock",
+      "android-wakelock"
+    ],
+    [
+      "evdev",
+      "evdev"
+    ],
+    [
+      "fuser",
+      "fuser"
+    ],
+    [
+      "hwcodec",
+      "hwcodec"
+    ],
+    [
+      "keepawake",
+      "keepawake-rs"
+    ],
+    [
+      "rust-pulsectl",
+      "pulsectl"
+    ],
+    [
+      "tao-macros",
+      "tao"
+    ]
+  ],
+  "no_localizados": [],
+  "bytes_totales": 34066225
+}
