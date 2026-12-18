@@ -110,6 +110,26 @@ del repositorio principal.
 - **Modificación alguna.** Es copia literal. Si algún paquete se modificara, dejaría de ser un
   archivo y tendría que decirlo aquí.
 
+## Verificación
+
+Comprobado clonando este repositorio y comparando **byte a byte** cada fichero contra la caché de
+cargo del equipo que construyó los binarios:
+
+| | |
+|---|---|
+| Ficheros idénticos | **4499** |
+| Ficheros ausentes | **0** |
+| Ficheros distintos | 7 |
+
+Los 7 que difieren son el propio `.gitattributes` de `tao` y seis fragmentos de changelog de
+`tao/tao/.changes/`. **Ninguno es código ni fichero de licencia.** La causa está identificada: el
+`.gitattributes` de `tao` contiene `* text=auto`, y en git las reglas del directorio más cercano
+ganan a las de la raíz, así que para esa ruta anula el `* -text` de este repositorio y git normaliza
+los finales de línea. Se deja así a propósito: quitar o alterar ese fichero haría que la copia
+dejara de ser literal, que es peor que una diferencia de saltos de línea en un changelog.
+
+Todos los `.rs`, `.c`, `.h`, `.toml` y ficheros de licencia son idénticos.
+
 ## Cómo se regeneró
 
 Con `scripts/reunir-dependencias-git.py` del repositorio principal, que lee los commits de
